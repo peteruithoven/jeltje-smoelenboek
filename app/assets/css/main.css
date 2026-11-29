@@ -14,6 +14,12 @@
   src: url('/fonts/BloggerSans-Bold.woff') format('woff');
   font-weight: 700;
   font-display: swap;
+  /* De hhea-tabel van de Bold heeft ascent/descent 0, waardoor browsers terugvallen op andere
+     metrics en de tekst te hoog in het label staat. Gebruik die van de Regular (1932/538 op 2048);
+     zie ook de correctie in server/utils/pdf.ts. */
+  ascent-override: 94.34%;
+  descent-override: 26.27%;
+  line-gap-override: 0%;
 }
 
 /* Huisstijl Repair Café Jeltje (repaircafejeltje.nl) */
