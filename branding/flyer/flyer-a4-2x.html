@@ -1,0 +1,54 @@
+<!doctype html>
+<!--
+  A4 liggend met twee A5-flyers (flyer.html) naast elkaar en een grijze kniplijn ertussen.
+  Afdrukken op 100% (niet "passend maken"), zonder "pagina's per vel".
+  PDF maken (vanuit de projectmap):
+    google-chrome --headless --no-pdf-header-footer \
+      --print-to-pdf=branding/flyer/flyer-smoelenboek-a4-2x.pdf branding/flyer/flyer-a4-2x.html
+-->
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <title>Flyer smoelenboek Repair Café Jeltje (2x A5 op A4)</title>
+    <style>
+      @page {
+        size: A4 landscape;
+        margin: 0;
+      }
+      * {
+        margin: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 297mm;
+        height: 210mm;
+        overflow: hidden;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      body {
+        display: flex;
+        position: relative;
+      }
+      iframe {
+        width: 148.5mm;
+        height: 210mm;
+        border: 0;
+        display: block;
+      }
+      .knip {
+        position: absolute;
+        left: 148.5mm;
+        top: 0;
+        bottom: 0;
+        border-left: 0.2mm dashed #b5b3af;
+      }
+    </style>
+  </head>
+  <body>
+    <iframe src="flyer.html" scrolling="no"></iframe>
+    <iframe src="flyer.html" scrolling="no"></iframe>
+    <div class="knip"></div>
+  </body>
+</html>
