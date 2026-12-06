@@ -137,7 +137,9 @@ const roleClasses: Record<RoleColor, string> = {
 
       <section>
         <label for="about" class="field-label">Vertel in één zin iets over jezelf</label>
-        <p class="field-hint">Bijvoorbeeld je hobby, je vak of waarom je graag repareert.</p>
+        <p class="field-hint">
+          Bijvoorbeeld je hobby, waarom je graag naar Jeltje komt of waarom je graag repareert.
+        </p>
         <textarea
           id="about"
           v-model="form.about"
